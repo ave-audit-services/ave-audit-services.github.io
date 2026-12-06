@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06070c">
+<title>Ave.ai Audit Services</title>
+<meta name="description" content="Smart contract audit reports from Ave.ai Audit Services, published in full in English and Chinese, each with a file hash you can check.">
+<link rel="canonical" href="https://audit-services.ave.ai/">
+<link rel="alternate" hreflang="en" href="https://audit-services.ave.ai/?lang=en">
+<link rel="alternate" hreflang="zh-CN" href="https://audit-services.ave.ai/?lang=zh">
+<link rel="alternate" hreflang="x-default" href="https://audit-services.ave.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ave.ai Audit Services">
+<meta property="og:title" content="Ave.ai Audit Services">
+<meta property="og:description" content="Smart contract audit reports, published in full in English and Chinese, each with a file hash you can check.">
+<meta property="og:url" content="https://audit-services.ave.ai/">
+<meta property="og:image" content="https://audit-services.ave.ai/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/boot.js"></script>
+</head>
+<body>
+<a class="skip" href="#audits" data-i18n="skip">Skip to the audit list</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Ave.ai Audit Services" data-i18n-attr="aria-label:meta.title">
+      <img class="brand-icon" src="assets/img/ave-icon.webp" width="28" height="28" alt="">
+      <img class="brand-word" src="assets/img/ave-wordmark.svg" width="55" height="15" alt="Ave.ai">
+      <span class="brand-sub" data-i18n="brand.sub">Audit Services</span>
+    </a>
+    <nav class="nav" aria-label="Sections" data-i18n-attr="aria-label:nav.label">
+      <a href="#audits" data-i18n="nav.audits">Audits</a>
+      <a href="#verify" data-i18n="nav.verify">Verify</a>
+      <a href="#method" data-i18n="nav.method">Method</a>
+      <a href="#severity" data-i18n="nav.severity">Severity</a>
+    </nav>
+    <div class="bar-end">
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-set-lang="zh" lang="zh-CN" aria-pressed="false">中文</button>
+        <button type="button" data-set-lang="en" lang="en" aria-pressed="true">EN</button>
+      </div>
+      <a class="pill" href="https://ave.ai" target="_blank" rel="noopener">ave.ai<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4.5 2.5h-2v7h7v-2M7 2.5h2.5V5M9.5 2.5l-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <h1 id="hero-title" data-i18n="hero.title">Audit reports you can check for yourself.</h1>
+    <p class="lede" data-i18n="hero.lede">Ave.ai Audit Services reviews smart contracts at source level and checks each finding against the live deployment. Every report is published here in full, in English and Chinese, with the hash of the file.</p>
+  </section>
+
+  <section id="audits" class="section section-first" aria-labelledby="audits-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 id="audits-title" data-i18n="audits.title">Audited projects</h2>
+          <p class="section-intro" data-i18n="audits.intro">Findings are shown as they stood on the report date.</p>
+        </div>
+        <span class="section-count" id="audits-count"></span>
+      </div>
+
+      <!-- The script replaces this list with the full register drawn from data/audits.js.
+           It stays as it is for visitors without JavaScript, so add one line here for each new audit. -->
+      <div id="register" class="register">
+        <ul class="register-static">
+          <li>
+            <strong>FIST GEN</strong>
+            <span>2026-12-05</span>
+            <a href="fistgen/FIST%20GEN%20Security%20Review%20Report%20-%20Ave.ai.pdf">English report (PDF)</a>
+            <a href="fistgen/FIST%20GEN%20%E5%AE%89%E5%85%A8%E5%AE%A1%E8%AE%A1%E6%8A%A5%E5%91%8A%20-%20Ave.ai.pdf" lang="zh-CN" hreflang="zh-CN">中文报告（PDF）</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify" class="section" aria-labelledby="verify-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="verify-title" data-i18n="verify.title">Verify a report file</h2>
+        <p class="section-intro" data-i18n="verify.intro">Got a report from a chat group or a project's website? Check that it is the one published here.</p>
+      </div>
+      <div>
+        <div class="verifier" id="verifier">
+          <div class="verifier-row">
+            <input class="sr-only" type="file" id="verify-file" accept="application/pdf,.pdf">
+            <label class="btn" for="verify-file" data-i18n="verify.choose">Choose a PDF</label>
+            <span class="verifier-hint" data-i18n="verify.drop">or drop it anywhere on this page</span>
+          </div>
+          <p class="verifier-private" data-i18n="verify.private">The file is hashed in your browser. Nothing is uploaded.</p>
+          <div class="result" id="verify-result" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <div class="manual">
+          <p data-i18n="verify.manual">You can also compute the hash yourself and compare it with the value listed under the report.</p>
+          <dl class="cmds">
+            <div>
+              <dt data-i18n="verify.mac">macOS, Linux</dt>
+              <dd><code>shasum -a 256 report.pdf</code></dd>
+            </div>
+            <div>
+              <dt data-i18n="verify.win">Windows</dt>
+              <dd><code>certutil -hashfile report.pdf SHA256</code></dd>
+            </div>
+          </dl>
+        </div>
+
+        <p class="origin"><span data-i18n="verify.origin.before">This register is served from </span><strong class="mono" id="origin-domain">audit-services.ave.ai</strong><span data-i18n="verify.origin.after">. Check the address bar before you trust a page that claims to list Ave.ai audits.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="section" aria-labelledby="method-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="method-title" data-i18n="method.title">How an audit is done</h2>
+        <p class="section-intro" data-i18n="method.intro">Every audit follows the same sequence.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3 data-i18n="method.1.t">Fix the target</h3>
+          <p data-i18n="method.1.d">The audit is tied to deployed addresses, the verified source for those addresses, and chain state at a stated block. Where a contract can be upgraded, the report says so and names the implementation it covers.</p>
+        </li>
+        <li>
+          <h3 data-i18n="method.2.t">Review the source</h3>
+          <p data-i18n="method.2.d">Access control, upgrade paths, accounting and rounding, state transitions, external calls and economic parameters are reviewed at source level. AI models audit the same code independently of each other.</p>
+        </li>
+        <li>
+          <h3 data-i18n="method.3.t">Test on-chain</h3>
+          <p data-i18n="method.3.d">Candidate issues are tested against the live deployment: storage and configuration reads, read-only simulations of privileged and user calls, and the event logs of real transactions. Only issues with a source-level cause and evidence from the deployment are reported as findings.</p>
+        </li>
+        <li>
+          <h3 data-i18n="method.4.t">Human review</h3>
+          <p data-i18n="method.4.d">The Ave.ai security team reviews the findings and the evidence before a report is issued.</p>
+        </li>
+        <li>
+          <h3 data-i18n="method.5.t">Publish</h3>
+          <p data-i18n="method.5.d">The full report is published here in English and Chinese with its file hash. A finding keeps the status it had on the report date until a fix has been reviewed.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="severity" class="section" aria-labelledby="severity-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="severity-title" data-i18n="severity.title">Severity scale</h2>
+        <p class="section-intro" data-i18n="severity.intro">How findings are graded. A taller bar means a more severe finding.</p>
+      </div>
+      <div>
+        <dl class="scale">
+          <div>
+            <dt class="sev-critical"><span class="scale-bar" aria-hidden="true"></span><span data-i18n="sev.critical">Critical</span></dt>
+            <dd data-i18n="severity.critical.d">Direct theft or permanent loss of user funds by an unprivileged party, with no meaningful preconditions.</dd>
+          </div>
+          <div>
+            <dt class="sev-high"><span class="scale-bar" aria-hidden="true"></span><span data-i18n="sev.high">High</span></dt>
+            <dd data-i18n="severity.high.d">Loss of all or most user funds, or a severe integrity failure, that requires a privileged role to act maliciously or to be compromised; or a realistic loss of funds by an unprivileged party under specific conditions.</dd>
+          </div>
+          <div>
+            <dt class="sev-medium"><span class="scale-bar" aria-hidden="true"></span><span data-i18n="sev.medium">Medium</span></dt>
+            <dd data-i18n="severity.medium.d">Partial loss or freezing of funds in narrower conditions, significant availability issues, or materially incorrect behavior.</dd>
+          </div>
+          <div>
+            <dt class="sev-low"><span class="scale-bar" aria-hidden="true"></span><span data-i18n="sev.low">Low</span></dt>
+            <dd data-i18n="severity.low.d">Limited risk, including mismatches between disclosure and on-chain settings, and designs that can be gamed with modest impact.</dd>
+          </div>
+          <div>
+            <dt class="sev-info"><span class="scale-bar" aria-hidden="true"></span><span data-i18n="sev.info">Informational</span></dt>
+            <dd data-i18n="severity.info.d">Design trade-offs, best practices and non-exploitable weaknesses, recorded as observations.</dd>
+          </div>
+        </dl>
+        <p class="scale-note" data-i18n="severity.note">Each report states the definitions it applies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="limits" class="section" aria-labelledby="limits-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="limits-title" data-i18n="limits.title">What an audit does not tell you</h2>
+        <p class="section-intro" data-i18n="limits.intro">Read this before you rely on a listing.</p>
+      </div>
+      <ul class="limits">
+        <li><strong data-i18n="limits.1.t">It is not an endorsement.</strong><span data-i18n="limits.1.d">A listing here means the code was reviewed. It does not mean the project is safe to use, and it is not investment advice.</span></li>
+        <li><strong data-i18n="limits.2.t">It describes one moment.</strong><span data-i18n="limits.2.d">Conclusions apply to the code and chain state at the snapshot block. An upgradeable contract can be changed afterwards.</span></li>
+        <li><strong data-i18n="limits.3.t">Open findings stay open.</strong><span data-i18n="limits.3.d">Read the findings before you rely on a project, especially any rated High or Critical.</span></li>
+        <li><strong data-i18n="limits.4.t">It has a scope.</strong><span data-i18n="limits.4.d">Front ends, off-chain services, key management and market risk are outside a contract audit unless the report says otherwise.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="section" aria-labelledby="contact-title" hidden>
+    <div class="wrap split">
+      <div>
+        <h2 id="contact-title" data-i18n="contact.title">Request an audit</h2>
+      </div>
+      <div>
+        <p class="contact-text" data-i18n="contact.text">Send the contract addresses, the chain, and a link to the verified source.</p>
+        <ul class="contact-list" id="contact-list"></ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="footer-brand">
+      <img src="assets/img/ave-icon.webp" width="20" height="20" alt="">
+      <img src="assets/img/ave-wordmark.svg" width="41" height="11" alt="Ave.ai">
+    </span>
+    <span id="footer-updated"></span>
+    <a href="https://ave.ai" target="_blank" rel="noopener" data-i18n="footer.main">Ave.ai main site</a>
+    <span id="footer-rights">© 2026 Ave.ai</span>
+  </div>
+</footer>
+
+<script src="data/audits.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
