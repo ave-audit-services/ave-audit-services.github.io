@@ -15,12 +15,12 @@ window.AVE_AUDIT_DATA = {
   /* 页脚的“更新于”日期，改动数据后顺手更新。 */
   updated: "2026-12-06",
 
-  /* “申请审计”的联系方式。留空时该栏目不显示。示例：
-     contact: [
-       { label: { en: "Email", zh: "邮箱" }, text: "name@example.com", href: "mailto:name@example.com" },
-       { label: "Telegram", text: "@example", href: "https://t.me/example" }
-     ], */
-  contact: [],
+  /* “申请审计”的联系方式。href 只接受 mailto: 和 https:// 开头的地址；
+     留空（contact: []）时该栏目和导航里的“联系”都不显示。 */
+  contact: [
+    { label: { en: "Email", zh: "邮箱" }, text: "dev@ave.ai", href: "mailto:dev@ave.ai" },
+    { label: "Telegram", text: "@Ly7751", href: "https://t.me/Ly7751" }
+  ],
 
   audits: [
     {

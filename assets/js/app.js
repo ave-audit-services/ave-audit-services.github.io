@@ -599,6 +599,8 @@
       return c && typeof c.href === "string" && /^(https:\/\/|mailto:)/i.test(c.href);
     });
     section.hidden = !items.length;
+    var navLink = document.getElementById("nav-contact");
+    if (navLink) navLink.hidden = !items.length;
     list.textContent = "";
     items.forEach(function (c) {
       var web = /^https:/i.test(c.href);
@@ -809,9 +811,9 @@
   /* ---------- start ---------- */
 
   try {
-    var audits = DATA.audits || [];
-    audits.forEach(function (a) {
-      openState[a.id] = audits.length === 1;
+    /* Details start collapsed. A link to one record (/#id) opens that record. */
+    (DATA.audits || []).forEach(function (a) {
+      openState[a.id] = false;
     });
     var target = hashRecordId();
     if (target) openState[target] = true;

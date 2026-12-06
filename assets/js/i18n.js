@@ -14,6 +14,7 @@ window.AVE_I18N = {
     "nav.verify": "Verify",
     "nav.method": "Method",
     "nav.severity": "Severity",
+    "nav.contact": "Contact",
     "lang.label": "Language",
 
     "hero.title": "Audit reports you can check for yourself.",
@@ -163,6 +164,7 @@ window.AVE_I18N = {
     "nav.verify": "核验报告",
     "nav.method": "审计方法",
     "nav.severity": "严重程度",
+    "nav.contact": "联系",
     "lang.label": "语言",
 
     "hero.title": "每一份审计报告，都能自己核验。",
